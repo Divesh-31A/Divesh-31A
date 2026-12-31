@@ -32,7 +32,7 @@ I'm a Computer Engineering graduate passionate about building web applications a
 ### 📫 Connect With Me
 
 - LinkedIn: [Divesh31](www.linkedin.com/in/divesh31)
-- Email:[](diveshprasad025@gmail.com)
+- Email:[diveshprasad025](diveshprasad025@gmail.com)
   
 
 ---
