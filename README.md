@@ -15,11 +15,11 @@ I'm a Computer Engineering graduate passionate about building web applications a
 
 **Frontend:** HTML5, CSS3, Bootstrap, React.js
 
-**Backend:** Core Java, Spring Boot, Node.js, Express.js, REST APIs
+**Backend:** Core Java, Spring Boot, Node.js, Express.js, REST APIs, JWT, Spring Security
 
 **Database:** MySQL, MongoDB
 
-**Tools & Platforms:** Git, GitHub, Postman, Eclipse, VS Code, Docker, AWS
+**Tools & Platforms:** MS EXCEL, Git, GitHub, Postman, Eclipse, VS Code, Docker, AWS , Figma, Canva
 
 ### 🚀 Featured Projects
 
@@ -31,8 +31,9 @@ I'm a Computer Engineering graduate passionate about building web applications a
 
 ### 📫 Connect With Me
 
-- LinkedIn: [Diveshprasads25](www.linkedin.com/in/divesh-prasad-s25)
-- GitHub: [@Divesh-31A](https://github.com/Divesh-31A)
+- LinkedIn: [Divesh31](www.linkedin.com/in/divesh31)
+- Email:[](diveshprasad025@gmail.com)
+  
 
 ---
 
